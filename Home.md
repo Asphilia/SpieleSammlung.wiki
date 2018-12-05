@@ -1,10 +1,10 @@
-Willkommen im Wiki des Projekts SpieleSammlung!
+# Willkommen im Wiki des Projekts SpieleSammlung!
 
-# Autor:
+## Autor:
 Asphilia
 
-# Updates:
+## Updates:
 1. Erstellung am 05.12.2018
 
-# funktionierende Spiele:
+## funktionierende Spiele:
 1. none
